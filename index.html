@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Papa's by Tara | Stuffed Potatoes &amp; Walking Tacos in Las Vegas</title>
-  <meta name="description" content="Papa's by Tara: loaded signature potatoes, walking tacos, protein bowls and elote cups in Las Vegas. Order by phone or DM on Instagram.">
+  <meta name="description" content="Papa's by Tara: Las Vegas food truck serving colossal loaded potatoes and walking taco meal deals. Catering for businesses and events. Call (702) 673-8956.">
   <meta property="og:title" content="Papa's by Tara | Get Stuffed, Las Vegas">
   <meta property="og:description" content="Loaded signature potatoes, walking tacos, protein bowls and elote cups. Order now: (702) 673-8956.">
   <meta property="og:image" content="images/menu-flyer.jpg">
@@ -107,6 +107,22 @@
     .card p { margin: 0; color: var(--muted); font-size: .95rem; }
     .price { position: absolute; top: 22px; right: 24px; background: var(--gold); color: #2a1200; font-weight: 700; padding: 4px 12px; border-radius: 999px; font-size: .95rem; }
 
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    .deal { display: flex; align-items: center; gap: 24px; background: linear-gradient(135deg, rgba(255,90,31,.18), rgba(255,197,49,.12)); border: 1px solid rgba(255,197,49,.35); border-radius: var(--radius); padding: 22px 26px; margin-bottom: 24px; }
+    .deal-price { font-family: "Anton", sans-serif; font-size: 3rem; color: var(--gold); line-height: 1; white-space: nowrap; }
+    .deal-price small { font-family: "Work Sans", sans-serif; font-size: .9rem; color: var(--muted); margin-left: 6px; }
+    .deal h3 { margin: 0 0 4px; }
+    .deal p { margin: 0; color: var(--muted); }
+    .note { color: var(--muted); margin: 22px 0 0; }
+    .note strong { color: var(--lime); }
+    .muted { color: var(--muted); margin: 0 0 16px; }
+    .step-title { display: flex; align-items: center; gap: 12px; font-size: 1.35rem; margin: 40px 0 12px; }
+    .step-title:first-of-type { margin-top: 0; }
+    .chip.plain { background: var(--night-2); border: 1px solid rgba(255,197,49,.4); color: var(--gold); }
+    .toppings .card h3 { margin-top: 0; color: var(--gold); }
+    .catering { background: linear-gradient(180deg, var(--night), #2b1240); }
+    .catering .card h3 { margin-top: 0; }
+    .card .price ~ h3 { padding-right: 60px; }
     .tacos { background: linear-gradient(180deg, var(--night), #2b1240); }
     .chips { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
     .chip { padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: .95rem; }
@@ -140,10 +156,12 @@
       .hero-img { transform: none; }
       .hero-img img { height: 420px; }
       .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: 1fr; }
     }
     @media (max-width: 600px) {
       .nav ul { display: none; }
-      .grid-4, .grid-2, .build ol { grid-template-columns: 1fr; }
+      .grid-4, .grid-2 { grid-template-columns: 1fr; }
+      .deal { flex-direction: column; align-items: flex-start; }
       section { padding: 60px 0; }
       .hero { padding: 50px 0 60px; }
     }
@@ -158,6 +176,7 @@
         <li><a href="#potatoes">Potatoes</a></li>
         <li><a href="#walking-tacos">Walking Tacos</a></li>
         <li><a href="#more">Bowls &amp; Elote</a></li>
+        <li><a href="#catering">Catering</a></li>
         <li><a href="#order">Order</a></li>
       </ul>
     </div>
@@ -169,7 +188,7 @@
         <p class="eyebrow">Now serving Las Vegas</p>
         <p class="script">Get Stuffed</p>
         <h1>Loaded Potatoes &amp; Walking Tacos</h1>
-        <p class="lead">Signature stuffed potatoes, walking tacos in your favorite bag of chips, protein bowls and elote cups. Pick one off the menu or build your own.</p>
+        <p class="lead">Colossal, football-sized loaded potatoes and walking tacos built right in your bag of chips, served from our food truck. Every meal comes with a drink and sides. Pick from the menu or build your own.</p>
         <div class="cta-row">
           <a class="btn btn-primary" href="tel:+17026738956">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
@@ -190,51 +209,95 @@
   <section id="potatoes">
     <div class="wrap">
       <h2 class="section-title">Signature Potatoes</h2>
-      <p class="section-sub">Big baked potatoes, split open and piled high.</p>
+      <p class="section-sub">Colossal potatoes loaded to perfection. Order a signature or build your own.</p>
+      <div class="deal">
+        <div class="deal-price">$20<small>+ tax</small></div>
+        <div>
+          <h3>Every potato is a full meal deal</h3>
+          <p>Comes with a drink and two sides: a small elote corn cup, plus your choice of mac &amp; cheese or Duke Beans.</p>
+        </div>
+      </div>
       <div class="grid grid-4">
         <article class="card">
           <div class="num">01</div>
           <h3>Carne Asada &amp; Duke Beans</h3>
-          <p>Carne asada piled on with Duke beans.</p>
+          <p>Tender, juicy carne asada piled high over our signature Duke Beans.</p>
         </article>
         <article class="card">
           <div class="num">02</div>
-          <h3>The Surf and Turf</h3>
-          <p>Steak and shrimp on one potato.</p>
+          <h3>The Surf &amp; Turf</h3>
+          <p>The heavyweight champ, loaded with steak and shrimp.</p>
         </article>
         <article class="card">
           <div class="num">03</div>
           <h3>Chicken Bacon Ranch</h3>
-          <p>Chicken, crispy bacon and ranch.</p>
+          <p>Seasoned grilled chicken, crispy bacon and creamy ranch.</p>
         </article>
         <article class="card">
           <div class="num">04</div>
-          <h3>The Duke Chili Beans</h3>
-          <p>Loaded up with Duke chili beans.</p>
+          <h3>"The Duke" Chili Beans</h3>
+          <p>Rich Duke Beans layered over warm, velvety mac &amp; cheese.</p>
         </article>
       </div>
+      <p class="note"><strong>What are Duke Beans?</strong> Our signature beans, packed with New Mexico Hatch green chile and ground beef.</p>
     </div>
   </section>
 
   <section id="walking-tacos" class="tacos">
     <div class="wrap">
       <h2 class="section-title">Walking Tacos</h2>
-      <p class="section-sub">All the toppings go right into the bag. Choose a bag from us, or bring your own.</p>
+      <p class="section-sub">Everything gets loaded right into the bag. Every walking taco meal comes with a drink, a small elote corn cup, and mac &amp; cheese or Duke Beans.</p>
+
+      <h3 class="step-title"><span class="step">1</span> Pick Your Chips</h3>
+      <p class="muted">Bring your own bag (encouraged) so you get exactly the flavor you crave, or grab one of ours.</p>
       <div class="chips">
         <span class="chip ruffles">Ruffles</span>
         <span class="chip doritos">Nacho Doritos</span>
         <span class="chip cheetos">Hot Cheetos</span>
         <span class="chip takis">Takis</span>
-        <span class="chip byo">Bring Your Own Bag</span>
+        <span class="chip byo">Or Your Favorite</span>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="price">$16</span>
+          <h3>Bring Your Own Bag</h3>
+          <p>Bring a standard bag of chips. Full meal deal, + tax.</p>
+        </article>
+        <article class="card">
+          <span class="price">$20</span>
+          <h3>We Supply the Bag</h3>
+          <p>No chips on you? We've got bags on deck for a $4 add-on. + tax.</p>
+        </article>
+        <article class="card">
+          <span class="price">$19</span>
+          <h3>Party-Size Upgrade</h3>
+          <p>Bring your own party-size bag and get triple the meat and portions for a $3 upcharge. + tax. (Party-size bags are BYO only.)</p>
+        </article>
+      </div>
+
+      <h3 class="step-title"><span class="step">2</span> Pick Two Proteins</h3>
+      <div class="chips">
+        <span class="chip plain">Chicken Bacon Ranch</span>
+        <span class="chip plain">Double Chicken</span>
+        <span class="chip plain">Carne Asada</span>
+        <span class="chip plain">Seasoned Shrimp</span>
+      </div>
+
+      <h3 class="step-title"><span class="step">3</span> Top It Off</h3>
+      <div class="grid grid-4 toppings">
+        <div class="card"><h3>Cheeses</h3><p>Shredded, cotija or warm nacho cheese</p></div>
+        <div class="card"><h3>Fresh Veggies</h3><p>Lettuce, tomatoes, onions and cilantro</p></div>
+        <div class="card"><h3>Heat &amp; Flavor</h3><p>Pickled jalapeños, red salsa or green salsa</p></div>
+        <div class="card"><h3>The Classics</h3><p>Sour cream and fresh guacamole</p></div>
       </div>
     </div>
   </section>
 
   <section id="more" class="build">
     <div class="wrap">
-      <h2 class="section-title">Bowls, Elote &amp; Build Your Own</h2>
-      <p class="section-sub">Not feeling a potato? Go for a bowl or a cup, or build your own.</p>
-      <div class="grid grid-2" style="margin-bottom:20px">
+      <h2 class="section-title">Bowls &amp; Elote</h2>
+      <p class="section-sub">Not feeling a potato? Go for a protein bowl or an elote cup.</p>
+      <div class="grid grid-2">
         <article class="card">
           <span class="price">$14</span>
           <h3>Protein Bowl</h3>
@@ -246,25 +309,31 @@
           <p>Grilled corn, crema, cotija, chili, cilantro and lime.</p>
         </article>
       </div>
-      <ol>
-        <li class="card">
-          <h3><span class="step">1</span> Choose Your Protein</h3>
-          <ul>
-            <li>Carne asada</li>
-            <li>Grilled chicken</li>
-            <li>Garlic butter shrimp</li>
-            <li>Crispy bacon</li>
-          </ul>
-        </li>
-        <li class="card">
-          <h3><span class="step">2</span> Pick Your Toppings</h3>
-          <ul>
-            <li>Duke beans, mac &amp; cheese, cheese and queso</li>
-            <li>Guacamole, pico de gallo, jalapeños and fresh veggies</li>
-            <li>Crunch from Hot Cheetos, Takis or Doritos</li>
-          </ul>
-        </li>
-      </ol>
+    </div>
+  </section>
+
+  <section id="catering" class="catering">
+    <div class="wrap">
+      <h2 class="section-title">Catering &amp; Private Events</h2>
+      <p class="section-sub">We'll bring the food truck straight to your lot. Now booking catering, employee appreciation days and private events.</p>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>Apartments &amp; Property Managers</h3>
+          <p>Give your residents a weekend treat right at the complex.</p>
+        </article>
+        <article class="card">
+          <h3>Dealerships &amp; Hospitals</h3>
+          <p>Boost morale with a lunch break your staff won't forget.</p>
+        </article>
+        <article class="card">
+          <h3>Conventions &amp; Corporate Events</h3>
+          <p>Massive portions and big flavor for your next Las Vegas event.</p>
+        </article>
+      </div>
+      <div class="cta-row" style="margin-top:28px">
+        <a class="btn btn-primary" href="tel:+17026738956">Call to Book: (702) 673-8956</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/papas_by_tara/" target="_blank" rel="noopener">DM Us on Instagram</a>
+      </div>
     </div>
   </section>
 
